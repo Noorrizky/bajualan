@@ -1,0 +1,1310 @@
+<!DOCTYPE html>
+<html lang="id" class="scroll-smooth">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Solusi Digital Lokal | Jasa Pembuatan Website Profesional</title>
+    <meta
+      name="description"
+      content="Jasa pembuatan website profesional untuk UMKM dan Instansi di Kabupaten. Cepat, Aman, dan Modern."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://njk.my.id/" />
+    <meta
+      property="og:title"
+      content="Jasa Pembuatan Website Banjarbaru | njk.my.id"
+    />
+    <meta
+      property="og:description"
+      content="Bikin website murah dan profesional untuk UMKM & Instansi. Mulai 1 jutaan, gratis konsultasi."
+    />
+    <meta
+      property="og:image"
+      content="https://njk.my.id/assets/images/og-image.jpg"
+    />
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://njk.my.id/" />
+    <meta
+      property="twitter:title"
+      content="Jasa Pembuatan Website Banjarbaru | njk.my.id"
+    />
+    <meta
+      property="twitter:description"
+      content="Bikin website murah dan profesional untuk UMKM & Instansi. Mulai 1 jutaan, gratis konsultasi."
+    />
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <script>
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              primary: {
+                50: "#eff6ff",
+                100: "#dbeafe",
+                500: "#3b82f6",
+                600: "#2563eb", // Brand Color Utama
+                700: "#1d4ed8",
+              },
+              darkbg: "#0f172a", // Slate 900
+              darkcard: "#1e293b", // Slate 800
+            },
+            fontFamily: {
+              sans: ["Inter", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <style>
+      body {
+        font-family: "Inter", sans-serif;
+      }
+      /* Hide scrollbar for neatness but allow scroll */
+      ::-webkit-scrollbar {
+        width: 8px;
+      }
+      ::-webkit-scrollbar-track {
+        background: transparent;
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #cbd5e1;
+        border-radius: 4px;
+      }
+      .dark ::-webkit-scrollbar-thumb {
+        background: #475569;
+      }
+    </style>
+  </head>
+  <body
+    class="bg-gray-50 text-gray-900 dark:bg-darkbg dark:text-gray-100 transition-colors duration-300"
+  >
+    <div
+      id="splash-screen"
+      class="fixed inset-0 z-[9999] bg-white dark:bg-darkbg flex flex-col items-center justify-center transition-opacity duration-700"
+    >
+      <div class="text-center animate-fade-up">
+        <div
+          class="mb-4 inline-block p-3 rounded-full bg-blue-50 dark:bg-blue-900/20"
+        >
+          <svg
+            class="w-12 h-12 text-primary-600"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M13 10V3L4 14h7v7l9-11h-7z"
+            ></path>
+          </svg>
+        </div>
+
+        <h1
+          class="text-4xl md:text-6xl font-extrabold text-gray-900 dark:text-white tracking-tight"
+        >
+          Go <span class="text-primary-600">Digital.</span>
+        </h1>
+
+        <p
+          class="mt-4 text-gray-500 dark:text-gray-400 text-lg md:text-xl font-light"
+        >
+          Solusi Website Profesional untuk Bisnis Lokal
+        </p>
+
+        <div class="mt-8 flex justify-center">
+          <div
+            class="animate-spin rounded-full h-8 w-8 border-b-2 border-primary-600"
+          ></div>
+        </div>
+      </div>
+    </div>
+
+    <style>
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(20px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+      .animate-fade-up {
+        animation: fadeUp 0.8s ease-out forwards;
+      }
+    </style>
+    <nav
+      class="fixed w-full z-50 bg-white/90 dark:bg-darkbg/90 backdrop-blur-md border-b border-gray-200 dark:border-gray-800 transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex justify-between items-center h-16">
+          <div class="flex-shrink-0 flex items-center">
+            <span
+              class="text-2xl font-bold text-primary-600 dark:text-primary-500"
+              >njk<span class="text-gray-800 dark:text-white"
+                >.my.id</span
+              ></span
+            >
+          </div>
+
+          <div class="hidden md:flex space-x-8 items-center">
+            <a
+              href="#"
+              class="text-gray-600 hover:text-primary-600 dark:text-gray-300 dark:hover:text-white transition"
+              >Layanan</a
+            >
+            <a
+              href="#keunggulan"
+              class="text-gray-600 hover:text-primary-600 dark:text-gray-300 dark:hover:text-white transition"
+              >Teknologi</a
+            >
+            <a
+              href="#harga"
+              class="text-gray-600 hover:text-primary-600 dark:text-gray-300 dark:hover:text-white transition"
+              >Harga</a
+            >
+
+            <button
+              id="theme-toggle"
+              class="p-2 rounded-lg bg-gray-100 dark:bg-gray-700 text-gray-500 dark:text-gray-400 hover:bg-gray-200 dark:hover:bg-gray-600 focus:outline-none focus:ring-2 focus:ring-primary-500 transition"
+            >
+              <svg
+                id="theme-toggle-light-icon"
+                class="hidden w-5 h-5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 100 2h1z"
+                  fill-rule="evenodd"
+                  clip-rule="evenodd"
+                ></path>
+              </svg>
+              <svg
+                id="theme-toggle-dark-icon"
+                class="hidden w-5 h-5"
+                fill="currentColor"
+                viewBox="0 0 20 20"
+              >
+                <path
+                  d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"
+                ></path>
+              </svg>
+            </button>
+
+            <a
+              href="https://wa.me/6281234567890"
+              class="bg-primary-600 text-white px-5 py-2 rounded-full font-medium hover:bg-primary-700 transition shadow-lg shadow-primary-500/30"
+              >Konsultasi WA</a
+            >
+          </div>
+
+          <div class="md:hidden flex items-center">
+            <button
+              id="mobile-menu-button"
+              class="text-gray-500 hover:text-white focus:outline-none p-2"
+            >
+              <svg
+                class="h-6 w-6"
+                fill="none"
+                viewBox="0 0 24 24"
+                stroke="currentColor"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M4 6h16M4 12h16M4 18h16"
+                />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </div>
+      <div
+        id="mobile-menu"
+        class="hidden md:hidden bg-white dark:bg-darkcard border-t border-gray-200 dark:border-gray-700 absolute w-full"
+      >
+        <a
+          href="#layanan"
+          class="block px-4 py-3 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700"
+          >Layanan</a
+        >
+        <a
+          href="#harga"
+          class="block px-4 py-3 text-sm text-gray-700 dark:text-gray-200 hover:bg-gray-100 dark:hover:bg-gray-700"
+          >Harga</a
+        >
+        <a
+          href="https://wa.me/"
+          class="block px-4 py-3 text-sm font-bold text-primary-600 dark:text-primary-400"
+          >Hubungi Kami</a
+        >
+      </div>
+    </nav>
+
+    <section class="relative pt-32 pb-20 lg:pt-40 lg:pb-28 overflow-hidden">
+      <div
+        class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center relative z-10"
+      >
+        <h1
+          class="text-4xl tracking-tight font-extrabold text-gray-900 dark:text-white sm:text-5xl md:text-6xl"
+        >
+          <span class="block">Digitalisasi Bisnis Anda</span>
+          <span class="block text-primary-600 dark:text-primary-500 mt-2"
+            >Tanpa Ribet, Performa Cepat.</span
+          >
+        </h1>
+        <p
+          class="mt-6 max-w-lg mx-auto text-base text-gray-500 dark:text-gray-400 sm:text-lg md:mt-8 md:text-xl md:max-w-3xl"
+        >
+          Jasa pembuatan website profesional khusus untuk UMKM dan Instansi di
+          Kabupaten. Kami menggunakan teknologi modern untuk memastikan website
+          Anda cepat, aman, dan mudah ditemukan di Google.
+        </p>
+        <div
+          class="mt-10 max-w-sm mx-auto sm:max-w-none sm:flex sm:justify-center"
+        >
+          <div
+            class="space-y-4 sm:space-y-0 sm:mx-auto sm:inline-grid sm:grid-cols-2 sm:gap-5"
+          >
+            <a
+              href="#harga"
+              class="flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-primary-600 hover:bg-primary-700 md:py-4 md:text-lg shadow-lg shadow-primary-500/30 transition"
+            >
+              Lihat Paket
+            </a>
+            <a
+              href="#keunggulan"
+              class="flex items-center justify-center px-8 py-3 border border-gray-300 dark:border-gray-600 text-base font-medium rounded-md text-gray-700 dark:text-gray-200 bg-white dark:bg-darkcard hover:bg-gray-50 dark:hover:bg-gray-700 md:py-4 md:text-lg transition"
+            >
+              Pelajari Teknologi
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div
+        class="absolute top-0 left-1/2 w-full -translate-x-1/2 h-full z-0 pointer-events-none"
+      >
+        <div
+          class="absolute top-20 left-10 w-72 h-72 bg-primary-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 dark:opacity-10 animate-blob"
+        ></div>
+        <div
+          class="absolute top-20 right-10 w-72 h-72 bg-purple-400 rounded-full mix-blend-multiply filter blur-3xl opacity-20 dark:opacity-10 animate-blob animation-delay-2000"
+        ></div>
+      </div>
+    </section>
+
+    <section
+      id="keunggulan"
+      class="py-16 bg-white dark:bg-darkcard transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:text-center mb-12">
+          <h2
+            class="text-base text-primary-600 font-semibold tracking-wide uppercase"
+          >
+            Mengapa Kami?
+          </h2>
+          <p
+            class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-4xl"
+          >
+            Bukan Sekadar Template Biasa
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div
+            class="p-6 bg-gray-50 dark:bg-darkbg rounded-xl border border-gray-100 dark:border-gray-700 hover:shadow-lg transition"
+          >
+            <div
+              class="w-12 h-12 bg-blue-100 dark:bg-blue-900/30 rounded-lg flex items-center justify-center mb-4 text-primary-600 dark:text-primary-400"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M5 12h14M5 12a2 2 0 01-2-2V6a2 2 0 012-2h14a2 2 0 012 2v4a2 2 0 01-2 2M5 12a2 2 0 00-2 2v4a2 2 0 002 2h14a2 2 0 002-2v-4a2 2 0 00-2-2m-2-4h.01M17 16h.01"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+              Dedicated Infrastructure
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Website Anda di-hosting menggunakan VPS Pribadi (Dedicated).
+              Menjamin keamanan data yang lebih tinggi serta akses website yang
+              lebih cepat dan stabil.
+            </p>
+          </div>
+          <div
+            class="p-6 bg-gray-50 dark:bg-darkbg rounded-xl border border-gray-100 dark:border-gray-700 hover:shadow-lg transition"
+          >
+            <div
+              class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-600 dark:text-purple-400"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+              Sub-domain
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Hemat biaya tanpa beli domain! Website Anda akan di-hosting
+              menggunakan subdomain (contoh: bisnis.njk.my.id). Praktis dan siap
+              pakai.
+            </p>
+          </div>
+          <div
+            class="p-6 bg-gray-50 dark:bg-darkbg rounded-xl border border-gray-100 dark:border-gray-700 hover:shadow-lg transition"
+          >
+            <div
+              class="w-12 h-12 bg-green-100 dark:bg-green-900/30 rounded-lg flex items-center justify-center mb-4 text-green-600 dark:text-green-400"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M10 20l4-16m4 4l4 4-4 4M6 16l-4-4 4-4"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+              Stack Fleksibel
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Butuh cepat? Kami pakai <strong>WordPress</strong>. Butuh aplikasi
+              custom rumit? Kami bangun dengan <strong>Laravel</strong>. Solusi
+              tepat guna.
+            </p>
+          </div>
+          <div
+            class="p-6 bg-gray-50 dark:bg-darkbg rounded-xl border border-gray-100 dark:border-gray-700 hover:shadow-lg transition"
+          >
+            <div
+              class="w-12 h-12 bg-purple-100 dark:bg-purple-900/30 rounded-lg flex items-center justify-center mb-4 text-purple-600 dark:text-purple-400"
+            >
+              <svg
+                class="w-6 h-6"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M18.364 5.636l-3.536 3.536m0 5.656l3.536 3.536M9.172 9.172L5.636 5.636m3.536 9.192l-3.536 3.536M21 12a9 9 0 11-18 0 9 9 0 0118 0zm-5 0a4 4 0 11-8 0 4 4 0 018 0z"
+                ></path>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+              Support Lokal
+            </h3>
+            <p class="text-gray-600 dark:text-gray-400">
+              Kami ada di kabupaten Anda. Bisa bertemu langsung, konsultasi
+              tatap muka, dan pembayaran yang mudah.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section
+      id="harga"
+      class="py-16 bg-gray-50 dark:bg-darkbg transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-extrabold text-gray-900 dark:text-white">
+            Pilihan Paket Website
+          </h2>
+          <p class="mt-4 text-lg text-gray-500 dark:text-gray-400">
+            Belum termasuk hosting.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+          <div
+            class="bg-white dark:bg-darkcard rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-8 flex flex-col hover:border-primary-500 transition relative"
+          >
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">
+              UMKM Go Online
+            </h3>
+            <p class="text-gray-500 dark:text-gray-400 mt-2 text-sm">
+              Cocok untuk Landing Page / Profil Usaha.
+            </p>
+            <div class="my-6">
+              <span
+                class="text-4xl font-extrabold text-gray-900 dark:text-white"
+                >Rp 1jt</span
+              >
+              <span class="text-gray-500">/proyek</span>
+            </div>
+            <ul class="space-y-4 mb-8 flex-1">
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Technology: WordPress
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                1 Halaman (Landing Page)
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Tombol WhatsApp Order
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block w-full py-3 px-4 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-white font-medium rounded-lg text-center hover:bg-gray-200 dark:hover:bg-gray-600 transition"
+              >Pilih Paket</a
+            >
+          </div>
+
+          <div
+            class="bg-white dark:bg-darkcard rounded-2xl shadow-xl border-2 border-primary-500 p-8 flex flex-col transform md:-translate-y-4 relative"
+          >
+            <div
+              class="absolute top-0 right-0 bg-primary-600 text-white text-xs font-bold px-3 py-1 rounded-bl-lg rounded-tr-lg"
+            >
+              POPULER
+            </div>
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">
+              Company Profile
+            </h3>
+            <p class="text-gray-500 dark:text-gray-400 mt-2 text-sm">
+              Untuk Sekolah, Dinas, atau Kontraktor.
+            </p>
+            <div class="my-6">
+              <span
+                class="text-4xl font-extrabold text-gray-900 dark:text-white"
+                >Rp 3.5jt</span
+              >
+              <span class="text-gray-500">/proyek</span>
+            </div>
+            <ul class="space-y-4 mb-8 flex-1">
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Tech: WordPress / Laravel
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Hingga 5 Halaman
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-green-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Fitur Blog / Berita
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block w-full py-3 px-4 bg-primary-600 text-white font-medium rounded-lg text-center hover:bg-primary-700 transition shadow-lg shadow-primary-500/30"
+              >Pilih Paket</a
+            >
+          </div>
+
+          <div
+            class="bg-white dark:bg-darkcard rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-8 flex flex-col hover:border-primary-500 transition"
+          >
+            <h3 class="text-xl font-semibold text-gray-900 dark:text-white">
+              Aplikasi Custom
+            </h3>
+            <p class="text-gray-500 dark:text-gray-400 mt-2 text-sm">
+              Sistem Informasi, Booking, E-Katalog.
+            </p>
+            <div class="my-6">
+              <span
+                class="text-4xl font-extrabold text-gray-900 dark:text-white"
+                >Kontak</span
+              >
+              <span class="text-gray-500 text-sm block mt-1"
+                >Harga Sesuai Fitur</span
+              >
+            </div>
+            <ul class="space-y-4 mb-8 flex-1">
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-primary-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Technology: <strong>Laravel Full Stack</strong>
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-primary-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Custom Database Design
+              </li>
+              <li class="flex items-center text-gray-600 dark:text-gray-300">
+                <svg
+                  class="w-5 h-5 text-primary-500 mr-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M5 13l4 4L19 7"
+                  ></path>
+                </svg>
+                Dedicated Container VPS
+              </li>
+            </ul>
+            <a
+              href="#"
+              class="block w-full py-3 px-4 bg-gray-100 dark:bg-gray-700 text-gray-700 dark:text-white font-medium rounded-lg text-center hover:bg-gray-200 dark:hover:bg-gray-600 transition"
+              >Hubungi Kami</a
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="alur"
+      class="py-16 bg-gray-50 dark:bg-darkbg border-t border-gray-200 dark:border-gray-800 transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2 class="text-3xl font-extrabold text-gray-900 dark:text-white">
+            Cara Pemesanan
+          </h2>
+          <p class="mt-4 text-lg text-gray-500 dark:text-gray-400">
+            4 Langkah mudah website Anda online.
+          </p>
+        </div>
+
+        <div class="relative">
+          <div
+            class="hidden md:block absolute top-1/2 left-0 w-full h-1 bg-gray-200 dark:bg-gray-700 -translate-y-1/2 z-0"
+          ></div>
+
+          <div class="grid grid-cols-1 md:grid-cols-4 gap-8 relative z-10">
+            <div
+              class="bg-white dark:bg-darkcard p-6 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 text-center relative"
+            >
+              <div
+                class="w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 border-4 border-white dark:border-darkcard"
+              >
+                1
+              </div>
+              <h3 class="font-bold text-gray-900 dark:text-white mb-2">
+                Konsultasi
+              </h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400">
+                Diskusi kebutuhan & pilih paket via WhatsApp.
+              </p>
+            </div>
+            <div
+              class="bg-white dark:bg-darkcard p-6 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 text-center relative"
+            >
+              <div
+                class="w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 border-4 border-white dark:border-darkcard"
+              >
+                2
+              </div>
+              <h3 class="font-bold text-gray-900 dark:text-white mb-2">
+                Data & DP
+              </h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400">
+                Kirim materi (foto/teks) & pembayaran DP 50%.
+              </p>
+            </div>
+            <div
+              class="bg-white dark:bg-darkcard p-6 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 text-center relative"
+            >
+              <div
+                class="w-12 h-12 bg-primary-600 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 border-4 border-white dark:border-darkcard"
+              >
+                3
+              </div>
+              <h3 class="font-bold text-gray-900 dark:text-white mb-2">
+                Pengerjaan
+              </h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400">
+                Kami bangun website Anda (3-7 hari kerja).
+              </p>
+            </div>
+            <div
+              class="bg-white dark:bg-darkcard p-6 rounded-xl shadow-sm border border-gray-200 dark:border-gray-700 text-center relative"
+            >
+              <div
+                class="w-12 h-12 bg-green-500 text-white rounded-full flex items-center justify-center text-xl font-bold mx-auto mb-4 border-4 border-white dark:border-darkcard"
+              >
+                ✓
+              </div>
+              <h3 class="font-bold text-gray-900 dark:text-white mb-2">
+                Online!
+              </h3>
+              <p class="text-sm text-gray-500 dark:text-gray-400">
+                Pelunasan & Website siap diakses publik.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="portofolio"
+      class="py-16 bg-gray-50 dark:bg-darkbg transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-12">
+          <h2
+            class="text-base text-primary-600 font-semibold tracking-wide uppercase"
+          >
+            Hasil Karya
+          </h2>
+          <p
+            class="mt-2 text-3xl leading-8 font-extrabold tracking-tight text-gray-900 dark:text-white sm:text-4xl"
+          >
+            Portofolio Pilihan
+          </p>
+          <p
+            class="mt-4 max-w-2xl text-xl text-gray-500 dark:text-gray-400 lg:mx-auto"
+          >
+            Beberapa contoh website yang telah kami kerjakan untuk membantu
+            digitalisasi UMKM dan Instansi lokal.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div
+            class="group bg-white dark:bg-darkcard rounded-xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200 dark:border-gray-700 transition-all duration-300"
+          >
+            <div class="relative overflow-hidden h-48">
+              <img
+                src="https://placehold.co/600x400/1e293b/FFF?text=Web+Sekolah+Negeri"
+                alt="Website Sekolah"
+                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-blue-100 text-blue-800 text-xs font-bold px-3 py-1 rounded-full"
+              >
+                Instansi
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+                SDN 1 Nusantara
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Website profil sekolah dengan fitur pengumuman digital, galeri
+                kegiatan siswa, dan .
+              </p>
+              <a
+                href="#"
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 font-medium hover:underline"
+              >
+                Lihat Website
+                <svg
+                  class="w-4 h-4 ml-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white dark:bg-darkcard rounded-xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200 dark:border-gray-700 transition-all duration-300"
+          >
+            <div class="relative overflow-hidden h-48">
+              <img
+                src="https://placehold.co/600x400/78350f/FFF?text=Web+Cafe+Senja"
+                alt="Website Cafe"
+                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-orange-100 text-orange-800 text-xs font-bold px-3 py-1 rounded-full"
+              >
+                UMKM
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+                Kopi Senja
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Landing page modern untuk coffee shop dengan fitur menu digital,
+                lokasi Maps akurat, dan tombol hubungi via WhatsApp.
+              </p>
+              <a
+                href="#"
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 font-medium hover:underline"
+              >
+                Lihat Website
+                <svg
+                  class="w-4 h-4 ml-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+
+          <div
+            class="group bg-white dark:bg-darkcard rounded-xl overflow-hidden shadow-sm hover:shadow-xl border border-gray-200 dark:border-gray-700 transition-all duration-300"
+          >
+            <div class="relative overflow-hidden h-48">
+              <img
+                src="https://placehold.co/600x400/064e3b/FFF?text=Web+Kontraktor"
+                alt="Website Kontraktor"
+                class="w-full h-full object-cover transform group-hover:scale-110 transition-transform duration-500"
+              />
+              <div
+                class="absolute top-4 right-4 bg-green-100 text-green-800 text-xs font-bold px-3 py-1 rounded-full"
+              >
+                Jasa
+              </div>
+            </div>
+            <div class="p-6">
+              <h3 class="text-lg font-bold text-gray-900 dark:text-white mb-2">
+                Wijaya Konstruksi
+              </h3>
+              <p class="text-gray-600 dark:text-gray-400 text-sm mb-4">
+                Company profile profesional untuk jasa konstruksi. Menampilkan
+                portofolio proyek, daftar layanan, dan legalitas usaha.
+              </p>
+              <a
+                href="#"
+                class="inline-flex items-center text-primary-600 dark:text-primary-400 font-medium hover:underline"
+              >
+                Lihat Website
+                <svg
+                  class="w-4 h-4 ml-2"
+                  fill="none"
+                  stroke="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M17 8l4 4m0 0l-4 4m4-4H3"
+                  ></path>
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-12 text-center">
+          <p class="text-gray-600 dark:text-gray-300 mb-4">
+            Ingin website seperti contoh di atas?
+          </p>
+          <a
+            href="https://wa.me/6281234567890"
+            class="inline-flex items-center justify-center px-6 py-3 border border-transparent text-base font-medium rounded-full text-white bg-gray-900 dark:bg-gray-700 hover:bg-gray-800 dark:hover:bg-gray-600 transition shadow-lg"
+          >
+            Konsultasikan Ide Anda
+          </a>
+        </div>
+      </div>
+    </section>
+    <section
+      id="maintenance"
+      class="py-16 bg-gray-50 dark:bg-darkbg border-t border-gray-200 dark:border-gray-800 transition-colors duration-300"
+    >
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="lg:grid lg:grid-cols-2 lg:gap-16 items-center">
+          <div class="mb-10 lg:mb-0">
+            <h2
+              class="text-3xl font-extrabold text-gray-900 dark:text-white mb-4"
+            >
+              Biaya Operasional
+            </h2>
+            <p class="text-lg text-gray-500 dark:text-gray-400 mb-6">
+              Website ibarat sebuah bangunan digital. Agar tetap bisa diakses 24
+              jam, aman dari serangan virus, dan namanya tetap menjadi milik
+              Anda, diperlukan biaya perpanjangan rutin.
+            </p>
+
+            <div class="space-y-4">
+              <div class="flex items-start">
+                <div class="flex-shrink-0">
+                  <span
+                    class="flex items-center justify-center h-10 w-10 rounded-lg bg-primary-100 dark:bg-primary-900/30 text-primary-600 dark:text-primary-400"
+                  >
+                    <svg
+                      class="h-6 w-6"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M13 10V3L4 14h7v7l9-11h-7z"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-bold text-gray-900 dark:text-white">
+                    Performa Server Terjaga
+                  </h4>
+                  <p class="mt-1 text-gray-500 dark:text-gray-400 text-sm">
+                    Biaya ini mencakup sewa VPS (Cloud Server), listrik server,
+                    dan bandwidth agar web tidak lemot.
+                  </p>
+                </div>
+              </div>
+
+              <div class="flex items-start">
+                <div class="flex-shrink-0">
+                  <span
+                    class="flex items-center justify-center h-10 w-10 rounded-lg bg-green-100 dark:bg-green-900/30 text-green-600 dark:text-green-400"
+                  >
+                    <svg
+                      class="h-6 w-6"
+                      fill="none"
+                      viewBox="0 0 24 24"
+                      stroke="currentColor"
+                    >
+                      <path
+                        stroke-linecap="round"
+                        stroke-linejoin="round"
+                        stroke-width="2"
+                        d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"
+                      />
+                    </svg>
+                  </span>
+                </div>
+                <div class="ml-4">
+                  <h4 class="text-lg font-bold text-gray-900 dark:text-white">
+                    Keamanan & Backup
+                  </h4>
+                  <p class="mt-1 text-gray-500 dark:text-gray-400 text-sm">
+                    Rutin update versi PHP/WordPress untuk menutup celah
+                    keamanan dan backup data mingguan.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="bg-white dark:bg-darkcard rounded-2xl shadow-lg border border-gray-200 dark:border-gray-700 overflow-hidden"
+          >
+            <div
+              class="px-6 py-4 border-b border-gray-200 dark:border-gray-700 bg-gray-50 dark:bg-gray-800/50"
+            >
+              <h3 class="text-lg font-medium text-gray-900 dark:text-white">
+                Estimasi Biaya Rutin
+              </h3>
+            </div>
+            <div class="p-6">
+              <table class="w-full text-left">
+                <tbody class="divide-y divide-gray-200 dark:divide-gray-700">
+                  <tr>
+                    <td
+                      class="py-4 text-sm font-medium text-gray-900 dark:text-white"
+                    >
+                      Sewa Server & Maintenance
+                      <span class="block text-xs text-gray-500 font-normal mt-1"
+                        >Hosting, SSL, Update Core System</span
+                      >
+                    </td>
+                    <td
+                      class="py-4 text-sm text-right text-gray-600 dark:text-gray-300"
+                    >
+                      Rp 250.000<span class="text-xs">/bulan</span>
+                    </td>
+                  </tr>
+                     <tr>
+                    <td
+                      class="py-4 text-sm font-medium text-gray-900 dark:text-white"
+                    >
+                    
+                      Domain
+                      <span class="block text-xs text-gray-500 font-normal mt-1"
+                        >Dibayarkan setahun sekali</span
+                      >
+                    </td>
+                    <td
+                      class="py-4 text-sm text-right text-gray-600 dark:text-gray-300"
+                    >
+                      Tergantung pilihan domain<span class="text-xs"></span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      class="py-4 text-sm font-medium text-gray-900 dark:text-white"
+                    >
+                      Jasa Update Konten
+                      <span class="block text-xs text-gray-500 font-normal mt-1"
+                        >Jika Anda sibuk, kami yang input artikel/produk</span
+                      >
+                    </td>
+                    <td
+                      class="py-4 text-sm text-right text-gray-600 dark:text-gray-300"
+                    >
+                      Rp 100.000<span class="text-xs">/bulan</span>
+                    </td>
+                  </tr>
+                  <tr>
+                    <td
+                      class="py-4 text-sm font-medium text-gray-900 dark:text-white"
+                    >
+                      Jasa Update Website
+                      <span class="block text-xs text-gray-500 font-normal mt-1"
+                        >Jika Anda ingin update website, cukup deskripsikan dan akan kami update</span
+                      >
+                    </td>
+                    <td
+                      class="py-4 text-sm text-right text-gray-600 dark:text-gray-300"
+                    >
+                      Tergantung kerumitan<span class="text-xs"></span>
+                    </td>
+                  </tr>
+                </tbody>
+                <tfoot class="border-t-2 border-gray-200 dark:border-gray-600">
+                  <tr>
+                    <td
+                      class="pt-6 text-base font-bold text-gray-900 dark:text-white"
+                    >
+                      Hubungi kami untuk detail lebih lanjut
+                    </td>
+                  </tr>
+                </tfoot>
+              </table>
+              <div class="mt-6">
+                <a
+                  href="https://wa.me/6281234567890?text=Halo%20saya%20ingin%20tanya%20detail%20biaya%20perpanjangan"
+                  class="block w-full py-3 px-4 border border-gray-300 dark:border-gray-600 rounded-lg text-sm font-medium text-center text-gray-700 dark:text-gray-200 hover:bg-gray-50 dark:hover:bg-gray-700 transition"
+                >
+                  Tanya Detail di WhatsApp
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section
+      id="faq"
+      class="py-16 bg-white dark:bg-darkcard transition-colors duration-300"
+    >
+      <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+        <h2
+          class="text-3xl font-extrabold text-center text-gray-900 dark:text-white mb-8"
+        >
+          Pertanyaan Umum
+        </h2>
+
+        <div class="space-y-4">
+          <details
+            class="group bg-gray-50 dark:bg-darkbg rounded-lg p-4 cursor-pointer"
+          >
+            <summary
+              class="flex justify-between items-center font-medium text-gray-900 dark:text-white list-none"
+            >
+              <span>Berapa lama proses pembuatannya?</span>
+              <span class="transition group-open:rotate-180">
+                <svg
+                  fill="none"
+                  height="24"
+                  shape-rendering="geometricPrecision"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  viewBox="0 0 24 24"
+                  width="24"
+                >
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </span>
+            </summary>
+            <p
+              class="text-gray-600 dark:text-gray-400 mt-4 text-sm leading-relaxed"
+            >
+              Untuk paket UMKM biasanya 2-3 hari kerja setelah data lengkap.
+              Untuk Company Profile sekitar 5-7 hari kerja. Aplikasi custom
+              tergantung kerumitan.
+            </p>
+          </details>
+          <details
+            class="group bg-gray-50 dark:bg-darkbg rounded-lg p-4 cursor-pointer"
+          >
+            <summary
+              class="flex justify-between items-center font-medium text-gray-900 dark:text-white list-none"
+            >
+              <span>Apa yang harus saya siapkan?</span>
+              <span class="transition group-open:rotate-180">
+                <svg
+                  fill="none"
+                  height="24"
+                  shape-rendering="geometricPrecision"
+                  stroke="currentColor"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="1.5"
+                  viewBox="0 0 24 24"
+                  width="24"
+                >
+                  <path d="M6 9l6 6 6-6"></path>
+                </svg>
+              </span>
+            </summary>
+            <p
+              class="text-gray-600 dark:text-gray-400 mt-4 text-sm leading-relaxed"
+            >
+              Cukup siapkan nama domain yang diinginkan, logo (jika ada), foto
+              produk/kegiatan, dan teks profil usaha Anda. Sisanya kami yang
+              atur.
+            </p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <footer
+      class="bg-white dark:bg-darkbg border-t border-gray-200 dark:border-gray-800"
+    >
+      <div class="max-w-7xl mx-auto py-12 px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row justify-between items-center">
+          <div class="mb-4 md:mb-0">
+            <span class="text-2xl font-bold text-gray-900 dark:text-white"
+              >njk<span class="text-primary-600">.my.id</span></span
+            >
+            <p class="text-gray-500 dark:text-gray-400 text-sm mt-2">
+              Membantu bisnis lokal Go Digital.
+            </p>
+          </div>
+          <div class="flex space-x-6">
+            <a href="#" class="text-gray-400 hover:text-gray-500">Instagram</a>
+            <a href="#" class="text-gray-400 hover:text-gray-500">Facebook</a>
+            <a href="#" class="text-gray-400 hover:text-gray-500">Tiktok</a>
+          </div>
+        </div>
+        <div
+          class="mt-8 border-t border-gray-200 dark:border-gray-800 pt-8 text-center"
+        >
+          <p class="text-base text-gray-400">
+            &copy; 2025 njk. All rights reserved.
+          </p>
+        </div>
+      </div>
+    </footer>
+
+    <script>
+      // --- Logic Dark Mode ---
+      var themeToggleDarkIcon = document.getElementById(
+        "theme-toggle-dark-icon"
+      );
+      var themeToggleLightIcon = document.getElementById(
+        "theme-toggle-light-icon"
+      );
+
+      // Cek preferensi user saat load
+      if (
+        localStorage.getItem("color-theme") === "dark" ||
+        (!("color-theme" in localStorage) &&
+          window.matchMedia("(prefers-color-scheme: dark)").matches)
+      ) {
+        document.documentElement.classList.add("dark");
+        themeToggleLightIcon.classList.remove("hidden");
+      } else {
+        document.documentElement.classList.remove("dark");
+        themeToggleDarkIcon.classList.remove("hidden");
+      }
+
+      var themeToggleBtn = document.getElementById("theme-toggle");
+
+      themeToggleBtn.addEventListener("click", function () {
+        // Toggle icon
+        themeToggleDarkIcon.classList.toggle("hidden");
+        themeToggleLightIcon.classList.toggle("hidden");
+
+        // Jika set via localstorage
+        if (localStorage.getItem("color-theme")) {
+          if (localStorage.getItem("color-theme") === "light") {
+            document.documentElement.classList.add("dark");
+            localStorage.setItem("color-theme", "dark");
+          } else {
+            document.documentElement.classList.remove("dark");
+            localStorage.setItem("color-theme", "light");
+          }
+        } else {
+          if (document.documentElement.classList.contains("dark")) {
+            document.documentElement.classList.remove("dark");
+            localStorage.setItem("color-theme", "light");
+          } else {
+            document.documentElement.classList.add("dark");
+            localStorage.setItem("color-theme", "dark");
+          }
+        }
+      });
+
+      // --- Logic Mobile Menu ---
+      const btn = document.getElementById("mobile-menu-button");
+      const menu = document.getElementById("mobile-menu");
+
+      btn.addEventListener("click", () => {
+        menu.classList.toggle("hidden");
+      });
+
+      window.addEventListener("load", function () {
+        const splash = document.getElementById("splash-screen");
+
+        // Tahan splash screen minimal 1.5 detik agar user sempat baca
+        setTimeout(() => {
+          // Mulai fade out
+          splash.classList.add("opacity-0");
+          splash.classList.add("pointer-events-none"); // Agar bisa di-klik tembus saat fading
+
+          // Hapus elemen dari DOM setelah animasi selesai (0.7s sesuai duration-700 di CSS)
+          setTimeout(() => {
+            splash.remove();
+          }, 700);
+        }, 1500);
+      });
+    </script>
+  </body>
+</html>
